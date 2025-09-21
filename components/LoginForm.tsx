@@ -1,7 +1,7 @@
-import { type LoginFormData, loginSchema } from "@/lib/validations";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { useForm } from "react-hook-form";
 import { View } from "react-native";
+import { type LoginFormData, loginSchema } from "@/lib/validations";
 
 export function LoginForm() {
   const {
